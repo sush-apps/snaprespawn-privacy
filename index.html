@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SnapRespawn — Privacy Policy</title>
+<style>
+  :root { color-scheme: light dark; }
+  body {
+    margin: 0 auto; max-width: 44rem; padding: 2.5rem 1.25rem 5rem;
+    font: 16px/1.65 -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    color: #1b1b1f; background: #ffffff;
+  }
+  @media (prefers-color-scheme: dark) {
+    body { color: #e6e6ea; background: #131316; }
+    .summary { background: #1c2a22; border-color: #2e5a3f; }
+    a { color: #8ab4f8; }
+    code { background: #26262b; }
+  }
+  h1 { font-size: 1.9rem; line-height: 1.2; margin: 0 0 .25rem; letter-spacing: -.01em; }
+  h2 { font-size: 1.15rem; margin: 2.25rem 0 .5rem; }
+  .meta { color: #666; font-size: .9rem; margin-bottom: 2rem; }
+  .summary {
+    background: #eef7f0; border: 1px solid #cfe6d6; border-radius: 12px;
+    padding: 1rem 1.25rem; margin: 1.5rem 0 2rem;
+  }
+  .summary ul { margin: .5rem 0 0; padding-left: 1.2rem; }
+  ul { padding-left: 1.2rem; }
+  li { margin: .35rem 0; }
+  code { background: #f1f1f4; border-radius: 4px; padding: .1em .35em; font-size: .9em; }
+  table { border-collapse: collapse; width: 100%; margin: .75rem 0 1.25rem; font-size: .95rem; }
+  th, td { text-align: left; padding: .5rem .6rem; border-bottom: 1px solid #ddd; vertical-align: top; }
+  @media (prefers-color-scheme: dark) { th, td { border-color: #333; } }
+  footer { margin-top: 3rem; color: #666; font-size: .85rem; }
+</style>
+</head>
+<body>
+
+<h1>SnapRespawn — Privacy Policy</h1>
+<p class="meta">Last updated: 5 December 2026 · Applies to the Android app “SnapRespawn” (package <code>com.sush.snaprespawn</code>)</p>
+
+<div class="summary">
+  <strong>The short version</strong>
+  <ul>
+    <li>SnapRespawn collects <strong>no data</strong>.</li>
+    <li>It has <strong>no internet permission</strong>, so it cannot send anything off your device.</li>
+    <li>It reads which app you were just using <strong>at the moment you tap its tile</strong>, uses that to restart the app, and immediately forgets it.</li>
+    <li>There are <strong>no accounts, no analytics, no ads, and no third-party tracking SDKs</strong>.</li>
+  </ul>
+</div>
+
+<h2>1. What SnapRespawn does</h2>
+<p>SnapRespawn is a utility that restarts the app you are currently using. You add its tile to Quick Settings, and tapping that tile reloads the app on screen from its start screen. To do that, the app needs to know which app is on screen when you tap.</p>
+
+<h2>2. Information the app accesses</h2>
+<table>
+  <thead>
+    <tr><th>What</th><th>Why</th><th>Where it goes</th></tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><strong>Usage access</strong> (<code>PACKAGE_USAGE_STATS</code>)</td>
+      <td>To identify which app came to the foreground most recently, at the moment you tap the tile. This is the Android “Usage access” special permission, which you grant manually in system settings.</td>
+      <td>Read on your device only. Not stored, logged, or transmitted.</td>
+    </tr>
+    <tr>
+      <td><strong>Launcher entry points</strong> of installed apps</td>
+      <td>To start the detected app the same way tapping its icon does.</td>
+      <td>Read on your device only. The app can only see apps that appear in your launcher.</td>
+    </tr>
+  </tbody>
+</table>
+
+<p><strong>What usage access does not give us:</strong> it returns package and activity names — the identity of the app, not its contents. SnapRespawn cannot read what is displayed inside any app, cannot read your messages, files, keystrokes, passwords, or screen.</p>
+
+<h2>3. What SnapRespawn does not do</h2>
+<ul>
+  <li><strong>No internet access.</strong> The app does not request the Android internet permission, so it is technically incapable of transmitting data.</li>
+  <li><strong>No accounts or sign-in.</strong> There is nothing to register and no profile.</li>
+  <li><strong>No analytics, crash reporting, advertising, or tracking SDKs.</strong></li>
+  <li><strong>No access to</strong> your contacts, location, camera, microphone, photos, files, SMS, call logs, calendar, clipboard, or keystrokes.</li>
+  <li><strong>No accessibility service.</strong> SnapRespawn does not use Android’s Accessibility API and does not automate taps in other apps.</li>
+  <li><strong>No force-stopping.</strong> The app never kills or force-stops other apps; it restarts the app the same way you would from your launcher.</li>
+</ul>
+
+<h2>4. Storage and retention</h2>
+<p>SnapRespawn does not create a database, log, or settings file about your usage. Nothing is written to storage about which apps you open. The only related state is managed by Android itself: whether you granted Usage access, and whether the tile is in your Quick Settings. Both are controlled by you and removed when you revoke the permission, remove the tile, or uninstall the app.</p>
+
+<h2>5. Sharing</h2>
+<p>We do not share, sell, rent, or disclose any information, because none is collected. There are no third-party services integrated into the app.</p>
+
+<h2>6. Security</h2>
+<p>Because SnapRespawn has no network permission, the data it reads cannot be transmitted off your device. Access to usage data is enforced by Android and can be revoked by you at any time.</p>
+
+<h2>7. Your choices and control</h2>
+<ul>
+  <li><strong>Revoke Usage access:</strong> Settings → Apps → Special app access → Usage access → SnapRespawn → Don’t allow. The app stops working and shows its setup screen instead.</li>
+  <li><strong>Remove the tile:</strong> Quick Settings → Edit, then drag the SnapRespawn tile out.</li>
+  <li><strong>Uninstall:</strong> removes everything the app has.</li>
+</ul>
+<p>Because no data is collected or stored, there is no data for us to delete on your behalf.</p>
+
+<h2>8. Children</h2>
+<p>SnapRespawn is a general-purpose utility and is not directed at children. It collects no personal information from anyone, including children.</p>
+
+<h2>9. Changes to this policy</h2>
+<p>If the app’s behaviour changes in a way that affects your privacy — for example, if a future version adds analytics or network access — this policy will be updated before that version is released, and the “last updated” date above will change. Material changes will also be noted in the app’s Play Store listing.</p>
+
+<h2>10. Google Play</h2>
+<p>Google Play itself may collect information about app installs and usage under <a href="https://policies.google.com/privacy">Google’s own privacy policy</a>. That collection is performed by Google, not by SnapRespawn.</p>
+
+<h2>11. Contact</h2>
+<p>Questions about this policy or the app: <a href="mailto:apps.sush@gmail.com">apps.sush@gmail.com</a></p>
+
+<footer>
+  This policy applies to SnapRespawn on Google Play and to any copy of the app installed from an APK.
+</footer>
+
+</body>
+</html>
