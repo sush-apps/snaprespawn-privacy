@@ -1,0 +1,1 @@
+# snaprespawn-privacy
